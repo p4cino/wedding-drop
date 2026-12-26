@@ -11,7 +11,7 @@
 		"check-types": "tsc --noEmit"
 	},
 	"dependencies": {
-		"@googleapis/drive": "^27.1.0",
+		"@googleapis/drive": "^28.0.0",
 		"@tus/file-store": "^2.1.2",
 		"@tus/server": "^2.4.7",
 		"@wedding-drop/db": "workspace:*",
@@ -20,13 +20,13 @@
 		"p-queue": "^10.0.0",
 		"pdf-lib": "^1.17.1",
 		"qrcode": "^1.5.4",
-		"sharp": "^0.35.5"
+		"sharp": "^0.35.6"
 	},
 	"devDependencies": {
 		"@types/archiver": "^8.0.0",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.12",
 		"@types/qrcode": "^1.5.6",
-		"typescript": "^7.0.2",
-		"vitest": "^5.1.1"
+		"typescript": "^7.1.2",
+		"vitest": "^5.1.2"
 	}
 }
